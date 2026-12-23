@@ -3,7 +3,7 @@
   "signatures": [
     {
       "keyId": "437677fda2668332",
-      "signature": "wSvavmZdE1IDa9Pe3EMcZsetDiWTdQTz/C5K2EUrMl3qDk8EOC9sUdELAORfXUTjdba3AGGXoLFwKPr6vtnACQ=="
+      "signature": "/0l0G4zQjaLpCTspw6BfqCNljRvYdnwcPDGspQIpiiULGXB13XoepxNoXyupPUhOgsBUjBzHtLUhI9Njj4lfCA=="
     }
   ]
 }

@@ -1,13 +1,163 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 1,
-  "publishedAt": "2026-12-23T20:53:18.074Z",
+  "sequence": 2,
+  "publishedAt": "2026-12-23T20:53:23.916Z",
   "platform": {
     "version": "0.0.35",
     "releasedAt": "2026-12-23T20:53:18.074Z",
     "url": "https://github.com/mirshahreza/AppEndO-Release/releases/tag/v0.0.35",
     "security": false
   },
-  "packages": []
+  "packages": [
+    {
+      "name": {
+        "en": "CMS",
+        "fa": "مدیریت محتوا",
+        "ar": "إدارة المحتوى"
+      },
+      "summary": {
+        "en": "Write and publish the pages, news and articles of your site in Persian, English and Arabic.",
+        "fa": "صفحه‌ها، خبرها و مقاله‌های سایت را به فارسی، انگلیسی و عربی بنویسید و منتشر کنید.",
+        "ar": "اكتب صفحات موقعك وأخباره ومقالاته وانشرها بالفارسية والإنجليزية والعربية."
+      },
+      "description": {
+        "en": "CMS gives your editors one place for the content of a site. They write a text, choose its type and language, add images and tags, and move it from draft to published. Each save keeps an earlier version, so an older text can be brought back.\n\nThe package has the editing pages and a public API that gives only published content. It does not include the public site itself: your own site or portal reads the content from the API.\n\nBefore you start: it needs SQL Server. To let people who are not administrators edit content, add the CMS_EDITOR role in the role list and give it to them. Uninstalling the package deletes its content.",
+        "fa": "این بسته محتوای سایت را در یک جا جمع می‌کند. نویسنده متن را می‌نویسد، نوع و زبان آن را انتخاب می‌کند، تصویر و برچسب اضافه می‌کند و آن را از پیش‌نویس به منتشرشده می‌برد. با هر ذخیره یک نسخهٔ قبلی نگه داشته می‌شود تا بتوان متن قدیمی‌تر را برگرداند.\n\nبسته صفحه‌های ویرایش و یک API عمومی دارد که فقط محتوای منتشرشده را می‌دهد. خود سایت عمومی در بسته نیست و سایت یا درگاه شما محتوا را از این API می‌خواند.\n\nپیش از شروع: این بسته SQL Server لازم دارد. برای اینکه افراد غیر از ادمین هم محتوا را ویرایش کنند، نقش CMS_EDITOR را در فهرست نقش‌ها بسازید و به آن‌ها بدهید. با حذف بسته، محتوای آن هم حذف می‌شود.",
+        "ar": "تجمع هذه الحزمة محتوى الموقع في مكان واحد. يكتب المحرر النص ويختار نوعه ولغته ويضيف الصور والوسوم وينقله من مسودة إلى منشور. مع كل حفظ تُحفظ نسخة سابقة، فيمكن استعادة نص أقدم.\n\nتضم الحزمة صفحات التحرير وواجهة API عامة تقدّم المحتوى المنشور فقط. الموقع العام نفسه غير مضمّن، ويقرأ موقعك أو بوابتك المحتوى من هذه الواجهة.\n\nقبل البدء: تحتاج الحزمة إلى SQL Server. وليتمكن غير المديرين من تحرير المحتوى، أضف الدور CMS_EDITOR في قائمة الأدوار وامنحه لهم. إزالة الحزمة تحذف محتواها أيضًا."
+      },
+      "features": [
+        {
+          "en": "Pages, news, articles, announcements, galleries and guides in one list, with search and filters",
+          "fa": "صفحه، خبر، مقاله، اطلاعیه، گالری و راهنما در یک فهرست، با جست‌وجو و فیلتر",
+          "ar": "صفحات وأخبار ومقالات وإعلانات ومعارض وأدلة في قائمة واحدة مع البحث والتصفية"
+        },
+        {
+          "en": "Statuses from draft to in review, published and archived",
+          "fa": "وضعیت‌های پیش‌نویس، در حال بررسی، منتشرشده و بایگانی‌شده",
+          "ar": "حالات من مسودة إلى قيد المراجعة ومنشور ومؤرشف"
+        },
+        {
+          "en": "Images for each content, with a cover you choose",
+          "fa": "تصویر برای هر محتوا، با تصویر اصلی به انتخاب شما",
+          "ar": "صور لكل محتوى مع صورة غلاف تختارها"
+        },
+        {
+          "en": "Earlier versions of the text that can be restored",
+          "fa": "نسخه‌های قبلی متن که می‌توان آن‌ها را برگرداند",
+          "ar": "نسخ سابقة من النص يمكن استعادتها"
+        },
+        {
+          "en": "Tags, page address, and the title and description for search engines",
+          "fa": "برچسب، نشانی صفحه، و عنوان و توضیح برای موتورهای جست‌وجو",
+          "ar": "وسوم وعنوان الصفحة، والعنوان والوصف لمحركات البحث"
+        },
+        {
+          "en": "A warning when someone else changed the same content",
+          "fa": "هشدار وقتی شخص دیگری همان محتوا را تغییر داده است",
+          "ar": "تنبيه عندما يغيّر شخص آخر المحتوى نفسه"
+        },
+        {
+          "en": "A public API that gives only published content",
+          "fa": "API عمومی که فقط محتوای منتشرشده را می‌دهد",
+          "ar": "واجهة API عامة تقدّم المحتوى المنشور فقط"
+        }
+      ],
+      "category": "content",
+      "publisher": {
+        "name": "AppEndO",
+        "official": true
+      },
+      "license": {
+        "name": "AppEndO License",
+        "url": "https://github.com/mirshahreza/AppEndO-Release/blob/main/LICENSE"
+      },
+      "support": {
+        "url": "https://github.com/mirshahreza/AppEndO-Packages/issues"
+      },
+      "featured": 1,
+      "id": "cms",
+      "icon": {
+        "path": "packages/cms/images/1fc2ef6aa3265f75.svg",
+        "sha256": "1fc2ef6aa3265f7596503cdd7e5ec167f29d17a9e8947d3aba670b5bbec2147d"
+      },
+      "screenshots": [
+        {
+          "path": "packages/cms/images/d4c81b28cf589100.png",
+          "sha256": "d4c81b28cf589100cb4cbf2e8169e0a4364babad926212bf54c12a06d3f38762",
+          "alt": {
+            "en": "Content list with search and filters by type, status and language",
+            "fa": "فهرست محتوا با جست‌وجو و فیلتر نوع، وضعیت و زبان",
+            "ar": "قائمة المحتوى مع البحث والتصفية حسب النوع والحالة واللغة"
+          }
+        },
+        {
+          "path": "packages/cms/images/298b3b5cfe22b64a.png",
+          "sha256": "298b3b5cfe22b64a7fa42f51e3199c8d38c49dc48f24951e03b43dcecba19a79",
+          "alt": {
+            "en": "Editor with the text of an article and its publishing fields",
+            "fa": "ویرایشگر با متن یک مقاله و فیلدهای انتشار آن",
+            "ar": "المحرر مع نص مقال وحقول النشر"
+          }
+        },
+        {
+          "path": "packages/cms/images/6f99e824c2c2e024.png",
+          "sha256": "6f99e824c2c2e0241c67846099275b12b142517d4d5a780a0d2e38de7f389872",
+          "alt": {
+            "en": "Tags and how many contents use each one",
+            "fa": "برچسب‌ها و تعداد محتوای هر کدام",
+            "ar": "الوسوم وعدد المحتويات التي تستخدم كل وسم"
+          }
+        },
+        {
+          "path": "packages/cms/images/fa651fa383eb6dab.png",
+          "sha256": "fa651fa383eb6dab24f715f32adac2e7d551ef61ae2faecf9a1505131ec25997",
+          "alt": {
+            "en": "The same content list in Persian, from right to left",
+            "fa": "همان فهرست محتوا به فارسی و راست‌به‌چپ",
+            "ar": "قائمة المحتوى نفسها بالفارسية من اليمين إلى اليسار"
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "1.5.0",
+          "releasedAt": "2026-12-23T20:53:23.916Z",
+          "requiredAppVersion": ">=0.0.30 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.5.0/cms-1.5.0.zip",
+          "sizeBytes": 54825,
+          "sha256": "dc7f79dcdd249d31885208c8ed42dd07d854b0c1477d17d7ef16e7561315a3ec",
+          "security": false,
+          "notes": {
+            "en": "First public version.",
+            "fa": "اولین نسخهٔ عمومی.",
+            "ar": "أول إصدار عام."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_schema"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        }
+      ]
+    }
+  ]
 }
