@@ -2,9 +2,7 @@
 
 Public packages for the [AppEndO](https://github.com/mirshahreza/AppEndO-Release) platform.
 
-No package has been published here yet.
-
-## What will be here
+## What is here
 
 - `catalog.json`: the list of public packages, their versions, and the sha256 of every file
 - `catalog.json.sig`: the publisher's signature of that list
