@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 3,
-  "publishedAt": "2026-12-24T04:12:15.746Z",
+  "sequence": 4,
+  "publishedAt": "2026-12-24T04:31:43.645Z",
   "platform": {
     "version": "0.0.51",
     "releasedAt": "2026-12-24T04:12:15.746Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.5.1",
+          "releasedAt": "2026-12-24T04:31:43.645Z",
+          "requiredAppVersion": ">=0.0.30 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.5.1/cms-1.5.1.zip",
+          "sizeBytes": 54872,
+          "sha256": "154cbce85db821fa24bc73ddd6195389cb7a52ae3575571c972d3aa31027dc1a",
+          "security": false,
+          "notes": {
+            "en": "The package now names all of its database tables. Your contents do not change.",
+            "fa": "بسته حالا همهٔ جدول‌های پایگاه دادهٔ خود را معرفی می‌کند. محتوای شما تغییری نمی‌کند.",
+            "ar": "تُدرج الحزمة الآن جميع جداول قاعدة بياناتها. لا يتغير محتواك."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.5.0",
           "releasedAt": "2026-12-23T20:53:23.916Z",
