@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 8,
-  "publishedAt": "2026-12-24T06:30:34.193Z",
+  "sequence": 9,
+  "publishedAt": "2026-12-24T06:36:17.655Z",
   "platform": {
     "version": "0.0.53",
     "releasedAt": "2026-12-24T06:30:34.193Z",
@@ -415,6 +415,175 @@
             "workflows": [],
             "serverModules": [
               "dev-tools"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "MyOffice",
+        "fa": "مای‌آفیس",
+        "ar": "MyOffice"
+      },
+      "summary": {
+        "en": "Personal Excel workbooks and Word documents for every signed-in user, with sharing.",
+        "fa": "کارپوشه‌های اکسل و سندهای Word شخصی برای هر کاربر، با امکان اشتراک‌گذاری.",
+        "ar": "مصنفات Excel ومستندات Word شخصية لكل مستخدم، مع إمكان المشاركة."
+      },
+      "description": {
+        "en": "MyOffice gives every signed-in user a private place for spreadsheets and Word documents, right in the browser. A new file is visible only to the person who made it. The owner can share it with people by username, with everyone who is signed in, or with anyone who has the link, to view or to edit.\n\nA Word file can also be a letter template: write {{name}} where a value belongs, then fill in the values and get a new file, while the template stays as it is.\n\nBefore you start: it needs SQL Server. Two people can open one file, but they do not see each other's typing; if someone else saved first, you are told so and their work is not overwritten. Importing Excel brings values and formulas; charts, images and macros are left out. Uninstalling keeps the files in the database.",
+        "fa": "مای‌آفیس به هر کاربر واردشده جایی خصوصی برای صفحهٔ گسترده و سند Word می‌دهد، در همان مرورگر. فایل تازه را فقط سازنده‌اش می‌بیند. مالک می‌تواند آن را با نام کاربری به افراد، به همهٔ کاربران واردشده، یا به هر کسی که لینک را دارد بدهد، برای دیدن یا ویرایش.\n\nفایل Word می‌تواند قالب نامه هم باشد: جایی که مقدار لازم است {{name}} بنویسید، بعد مقدارها را پر کنید و یک فایل تازه بگیرید. خود قالب تغییر نمی‌کند.\n\nپیش از شروع: این بسته SQL Server لازم دارد. دو نفر می‌توانند یک فایل را باز کنند، ولی تایپ هم‌زمان یکدیگر را نمی‌بینند؛ اگر کسی زودتر ذخیره کرده باشد، به شما گفته می‌شود و کار او پاک نمی‌شود. از فایل اکسل، مقدارها و فرمول‌ها وارد می‌شوند و نمودار، تصویر و ماکرو کنار می‌مانند. با حذف بسته، فایل‌ها در پایگاه داده باقی می‌مانند.",
+        "ar": "يمنح MyOffice كل مستخدم مسجّل مكانًا خاصًا لجداول البيانات ومستندات Word داخل المتصفح. الملف الجديد لا يراه إلا من أنشأه. يمكن للمالك مشاركته مع أشخاص بأسماء المستخدمين، أو مع كل المستخدمين المسجلين، أو مع أي شخص لديه الرابط، للعرض أو للتحرير.\n\nويمكن أن يكون ملف Word قالب رسالة: اكتب {{name}} في موضع القيمة، ثم املأ القيم واحصل على ملف جديد، ويبقى القالب كما هو.\n\nقبل البدء: تحتاج الحزمة إلى SQL Server. يمكن لشخصين فتح ملف واحد، لكن لا يرى أحدهما كتابة الآخر؛ وإذا سبقك غيرك إلى الحفظ فستُبلَّغ بذلك ولن يُمحى عمله. استيراد Excel يجلب القيم والصيغ فقط، دون المخططات والصور ووحدات الماكرو. إزالة الحزمة تُبقي الملفات في قاعدة البيانات."
+      },
+      "features": [
+        {
+          "en": "Spreadsheets with formulas and several sheets",
+          "fa": "صفحهٔ گسترده با فرمول و چند برگه",
+          "ar": "جداول بيانات بصيغ وعدة أوراق"
+        },
+        {
+          "en": "Import an Excel file, and download a workbook as Excel",
+          "fa": "ورود فایل اکسل و دریافت کارپوشه به‌صورت اکسل",
+          "ar": "استيراد ملف Excel وتنزيل المصنف بصيغة Excel"
+        },
+        {
+          "en": "Word documents, with right-to-left Persian and Arabic",
+          "fa": "سند Word با پشتیبانی راست‌به‌چپ برای فارسی و عربی",
+          "ar": "مستندات Word مع دعم الكتابة من اليمين إلى اليسار"
+        },
+        {
+          "en": "Letter templates with blanks to fill",
+          "fa": "قالب نامه با جاهای خالی برای پر کردن",
+          "ar": "قوالب رسائل بفراغات تُملأ"
+        },
+        {
+          "en": "Private by default; share by username or link, to view or to edit",
+          "fa": "خصوصی از ابتدا؛ اشتراک با نام کاربری یا لینک، برای دیدن یا ویرایش",
+          "ar": "خاصة افتراضيًا؛ مشاركة باسم المستخدم أو بالرابط، للعرض أو للتحرير"
+        },
+        {
+          "en": "The assistant can read and change workbooks in chat",
+          "fa": "دستیار می‌تواند در چت کارپوشه‌ها را بخواند و تغییر دهد",
+          "ar": "يمكن للمساعد قراءة المصنفات وتعديلها في الدردشة"
+        }
+      ],
+      "category": "content",
+      "publisher": {
+        "name": "AppEndO",
+        "official": true
+      },
+      "license": {
+        "name": "AppEndO License",
+        "url": "https://github.com/mirshahreza/AppEndO-Release/blob/main/LICENSE"
+      },
+      "support": {
+        "url": "https://github.com/mirshahreza/AppEndO-Packages/issues"
+      },
+      "featured": 4,
+      "id": "my-office",
+      "icon": {
+        "path": "packages/my-office/images/d7d616e4f2d1b49e.svg",
+        "sha256": "d7d616e4f2d1b49e245ade42969bf0f34081dd5fb1fc1e114a79dbf5de2c22a9"
+      },
+      "screenshots": [
+        {
+          "path": "packages/my-office/images/dcbde34cc45c8e48.png",
+          "sha256": "dcbde34cc45c8e486758e6c95d1b3904954c40eaf2d13e740c9f6633a872aeff",
+          "alt": {
+            "en": "A workbook open in the browser",
+            "fa": "یک کارپوشهٔ باز در مرورگر",
+            "ar": "مصنف مفتوح في المتصفح"
+          }
+        },
+        {
+          "path": "packages/my-office/images/3c0e98b7597e8207.png",
+          "sha256": "3c0e98b7597e8207d10e6d290a218bcfc828da9351d4a681ffc3664abc5a60c0",
+          "alt": {
+            "en": "A Word document open in the browser",
+            "fa": "یک سند Word باز در مرورگر",
+            "ar": "مستند Word مفتوح في المتصفح"
+          }
+        },
+        {
+          "path": "packages/my-office/images/451e43b3c7d02d94.png",
+          "sha256": "451e43b3c7d02d94bfa40dd4a8ff3195ccd16b980e47c08f48ffdb9bc0af7c6b",
+          "alt": {
+            "en": "Sharing a document with other people",
+            "fa": "اشتراک یک سند با دیگران",
+            "ar": "مشاركة مستند مع آخرين"
+          }
+        },
+        {
+          "path": "packages/my-office/images/8da80cdb878765df.png",
+          "sha256": "8da80cdb878765dfc133a01dac02441be05428c9c07bb07ed14a4d2587af6079",
+          "alt": {
+            "en": "The list of documents in Persian",
+            "fa": "فهرست سندها به فارسی",
+            "ar": "قائمة المستندات بالفارسية"
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-24T06:36:17.655Z",
+          "requiredAppVersion": ">=0.0.53 <0.1.0",
+          "dependencies": [],
+          "file": "packages/my-office/0.1.7/my-office-0.1.7.zip",
+          "sizeBytes": 6558522,
+          "sha256": "fcbe1d0fa3ea9ca1dedfff881ac9f26c650d02bf81954a2b1e8827b2928936ac",
+          "security": false,
+          "notes": {
+            "en": "First public version. What you type while a file is being saved is kept, and a save no longer overwrites what someone else saved.",
+            "fa": "اولین نسخهٔ عمومی. آنچه هنگام ذخیرهٔ فایل تایپ می‌کنید می‌ماند، و ذخیره دیگر کار ذخیره‌شدهٔ شخص دیگر را پاک نمی‌کند.",
+            "ar": "أول إصدار عام. يبقى ما تكتبه أثناء حفظ الملف، ولم يعد الحفظ يمحو ما حفظه شخص آخر."
+          },
+          "contents": {
+            "pages": [
+              "my-documents",
+              "my-workbooks",
+              "shared-document",
+              "shared-workbook"
+            ],
+            "tables": [
+              "myo_documents",
+              "myo_workbooks"
+            ],
+            "apis": [
+              "DELETE /api/my-office/documents/:id",
+              "DELETE /api/my-office/workbooks/:id",
+              "GET /api/my-office/documents",
+              "GET /api/my-office/documents/:id",
+              "GET /api/my-office/documents/:id/placeholders",
+              "GET /api/my-office/documents/shared",
+              "GET /api/my-office/workbooks",
+              "GET /api/my-office/workbooks/:id",
+              "GET /api/my-office/workbooks/:id/read-text",
+              "GET /api/my-office/workbooks/:id/sum-column",
+              "GET /api/my-office/workbooks/:id/xlsx",
+              "GET /api/my-office/workbooks/shared",
+              "PATCH /api/my-office/documents/:id",
+              "PATCH /api/my-office/documents/:id/access",
+              "PATCH /api/my-office/workbooks/:id",
+              "PATCH /api/my-office/workbooks/:id/access",
+              "POST /api/my-office/documents",
+              "POST /api/my-office/documents/:id/fill",
+              "POST /api/my-office/workbooks",
+              "POST /api/my-office/workbooks/:id/cells",
+              "POST /api/my-office/workbooks/:id/copy",
+              "POST /api/my-office/workbooks/:id/rows",
+              "POST /api/my-office/workbooks/import"
+            ],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "my-office"
             ],
             "languages": [
               "ar",
