@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 9,
-  "publishedAt": "2026-12-24T06:36:17.655Z",
+  "sequence": 10,
+  "publishedAt": "2026-12-24T16:33:06.684Z",
   "platform": {
     "version": "0.0.53",
     "releasedAt": "2026-12-24T06:30:34.193Z",
@@ -213,9 +213,9 @@
         "ar": "ملفات الخوادم وطرفيات SSH وأسطح المكتب البعيدة وطلبات API وGit داخل الاستوديو."
       },
       "description": {
-        "en": "Dev Tools adds five tools to the Studio menu: SFTP and FTP files, an SSH terminal, remote desktop (RDP), API Talk for HTTP requests, and Git for the folder the app runs in. Each tool has its own page and its own role, so you decide who gets which one.\n\nA project keeps the servers and API collections of one system together, by environment. Production has a red mark and asks before files are deleted or data is changed.\n\nConnections and request collections belong to the person who made them. The owner can share one with a colleague to use or to edit. Passwords and keys are stored encrypted and are never sent to the page.\n\nBefore you start: it needs SQL Server. Remote desktop also needs the free gateway Apache Guacamole guacd next to the app. The first time you open an SSH or SFTP connection, you confirm the identity key of the server; if the key changes later, the connection is refused until its owner confirms the new one. Plain FTP is not encrypted. API Talk calls private and local addresses only when the server administrator has allowed them. Uninstalling keeps the connections and collections.",
-        "fa": "این بسته پنج ابزار به منوی استودیو اضافه می‌کند: فایل‌های SFTP و FTP، ترمینال SSH، ریموت دسکتاپ (RDP)، گفتگوی API برای درخواست‌های HTTP، و گیت برای پوشه‌ای که برنامه در آن اجرا می‌شود. هر ابزار صفحه و نقش خودش را دارد و شما تعیین می‌کنید چه کسی به کدام دسترسی داشته باشد.\n\nهر پروژه سرورها و مجموعه‌های API یک سامانه را به تفکیک محیط کنار هم نگه می‌دارد. محیط عملیاتی نشان قرمز دارد و پیش از حذف فایل یا تغییر داده تأیید می‌خواهد.\n\nاتصال‌ها و مجموعه‌های درخواست مال سازندهٔ آن‌هاست. مالک می‌تواند هر کدام را برای استفاده یا ویرایش با همکارش به اشتراک بگذارد. رمزها و کلیدها رمزنگاری‌شده ذخیره می‌شوند و هیچ‌وقت به صفحه فرستاده نمی‌شوند.\n\nپیش از شروع: این بسته SQL Server لازم دارد. ریموت دسکتاپ به درگاه رایگان Apache Guacamole guacd در کنار برنامه هم نیاز دارد. بار اولی که یک اتصال SSH یا SFTP را باز می‌کنید، کلید شناسایی سرور را تأیید می‌کنید؛ اگر کلید بعداً عوض شود، اتصال تا تأیید دوبارهٔ مالک رد می‌شود. FTP ساده رمزنگاری ندارد. گفتگوی API نشانی‌های خصوصی و محلی را فقط وقتی صدا می‌زند که مدیر سرور آن‌ها را مجاز کرده باشد. با حذف بسته، اتصال‌ها و مجموعه‌ها باقی می‌مانند.",
-        "ar": "تضيف هذه الحزمة خمس أدوات إلى قائمة الاستوديو: ملفات SFTP وFTP، وطرفية SSH، وسطح المكتب البعيد (RDP)، ومحادثة API لطلبات HTTP، وGit للمجلد الذي يعمل فيه التطبيق. لكل أداة صفحتها ودورها، فتقرر أنت من يصل إلى أي منها.\n\nيجمع كل مشروع خوادم النظام ومجموعات API حسب البيئة. وتظهر على بيئة الإنتاج علامة حمراء ويُطلب التأكيد قبل حذف الملفات أو تغيير البيانات.\n\nالاتصالات ومجموعات الطلبات ملك لمن أنشأها، ويمكن للمالك مشاركتها مع زميل للاستخدام أو التحرير. تُخزَّن كلمات المرور والمفاتيح مشفّرة ولا تُرسل إلى الصفحة أبدًا.\n\nقبل البدء: تحتاج الحزمة إلى SQL Server. ويحتاج سطح المكتب البعيد أيضًا إلى البوابة المجانية Apache Guacamole guacd بجانب التطبيق. عند فتح اتصال SSH أو SFTP لأول مرة تؤكد مفتاح هوية الخادم؛ وإذا تغيّر المفتاح لاحقًا يُرفض الاتصال حتى يؤكد مالكه المفتاح الجديد. أما FTP العادي فغير مشفّر. لا تستدعي محادثة API العناوين الخاصة أو المحلية إلا إذا سمح بها مسؤول الخادم. إزالة الحزمة تُبقي الاتصالات والمجموعات."
+        "en": "Dev Tools adds five tools to the Studio menu: SFTP and FTP files, an SSH terminal, remote desktop (RDP), API Talk for HTTP requests, and Git for the folder the app runs in. Each tool has its own page and its own role, so you decide who gets which one.\n\nA project keeps the servers and API collections of one system together, by environment, and notes which Kafka services run on which machines. Production has a red mark and asks before files are deleted or data is changed.\n\nConnections and request collections belong to the person who made them. The owner can share one with a colleague to use or to edit. Passwords and keys are stored encrypted and are never sent to the page.\n\nBefore you start: it needs SQL Server. For now AppEndO opens the pages of this package only for administrators, also when someone else has the role of a tool. Remote desktop also needs the free gateway Apache Guacamole guacd next to the app. The first time you open an SSH or SFTP connection, you confirm the identity key of the server; if the key changes later, the connection is refused until its owner confirms the new one. Plain FTP is not encrypted. API Talk calls private and local addresses only when the server administrator has allowed them. Uninstalling keeps the connections and collections.",
+        "fa": "این بسته پنج ابزار به منوی استودیو اضافه می‌کند: فایل‌های SFTP و FTP، ترمینال SSH، ریموت دسکتاپ (RDP)، گفتگوی API برای درخواست‌های HTTP، و گیت برای پوشه‌ای که برنامه در آن اجرا می‌شود. هر ابزار صفحه و نقش خودش را دارد و شما تعیین می‌کنید چه کسی به کدام دسترسی داشته باشد.\n\nهر پروژه سرورها و مجموعه‌های API یک سامانه را به تفکیک محیط کنار هم نگه می‌دارد و ثبت می‌کند کدام سرویس Kafka روی کدام ماشین اجرا می‌شود. محیط عملیاتی نشان قرمز دارد و پیش از حذف فایل یا تغییر داده تأیید می‌خواهد.\n\nاتصال‌ها و مجموعه‌های درخواست مال سازندهٔ آن‌هاست. مالک می‌تواند هر کدام را برای استفاده یا ویرایش با همکارش به اشتراک بگذارد. رمزها و کلیدها رمزنگاری‌شده ذخیره می‌شوند و هیچ‌وقت به صفحه فرستاده نمی‌شوند.\n\nپیش از شروع: این بسته SQL Server لازم دارد. فعلاً AppEndO صفحه‌های این بسته را فقط برای مدیران باز می‌کند، حتی اگر فرد دیگری نقش یک ابزار را داشته باشد. ریموت دسکتاپ به درگاه رایگان Apache Guacamole guacd در کنار برنامه هم نیاز دارد. بار اولی که یک اتصال SSH یا SFTP را باز می‌کنید، کلید شناسایی سرور را تأیید می‌کنید؛ اگر کلید بعداً عوض شود، اتصال تا تأیید دوبارهٔ مالک رد می‌شود. FTP ساده رمزنگاری ندارد. گفتگوی API نشانی‌های خصوصی و محلی را فقط وقتی صدا می‌زند که مدیر سرور آن‌ها را مجاز کرده باشد. با حذف بسته، اتصال‌ها و مجموعه‌ها باقی می‌مانند.",
+        "ar": "تضيف هذه الحزمة خمس أدوات إلى قائمة الاستوديو: ملفات SFTP وFTP، وطرفية SSH، وسطح المكتب البعيد (RDP)، ومحادثة API لطلبات HTTP، وGit للمجلد الذي يعمل فيه التطبيق. لكل أداة صفحتها ودورها، فتقرر أنت من يصل إلى أي منها.\n\nيجمع كل مشروع خوادم النظام ومجموعات API حسب البيئة، ويسجّل أي خدمات Kafka تعمل على أي أجهزة. وتظهر على بيئة الإنتاج علامة حمراء ويُطلب التأكيد قبل حذف الملفات أو تغيير البيانات.\n\nالاتصالات ومجموعات الطلبات ملك لمن أنشأها، ويمكن للمالك مشاركتها مع زميل للاستخدام أو التحرير. تُخزَّن كلمات المرور والمفاتيح مشفّرة ولا تُرسل إلى الصفحة أبدًا.\n\nقبل البدء: تحتاج الحزمة إلى SQL Server. حاليًا يفتح AppEndO صفحات هذه الحزمة للمسؤولين فقط، حتى لو كان لدى شخص آخر دور إحدى الأدوات. ويحتاج سطح المكتب البعيد أيضًا إلى البوابة المجانية Apache Guacamole guacd بجانب التطبيق. عند فتح اتصال SSH أو SFTP لأول مرة تؤكد مفتاح هوية الخادم؛ وإذا تغيّر المفتاح لاحقًا يُرفض الاتصال حتى يؤكد مالكه المفتاح الجديد. أما FTP العادي فغير مشفّر. لا تستدعي محادثة API العناوين الخاصة أو المحلية إلا إذا سمح بها مسؤول الخادم. إزالة الحزمة تُبقي الاتصالات والمجموعات."
       },
       "features": [
         {
@@ -316,6 +316,116 @@
         }
       ],
       "versions": [
+        {
+          "version": "2.4.0",
+          "releasedAt": "2026-12-24T16:33:06.684Z",
+          "requiredAppVersion": ">=0.0.51 <0.1.0",
+          "dependencies": [],
+          "file": "packages/dev-tools/2.4.0/dev-tools-2.4.0.zip",
+          "sizeBytes": 510435,
+          "sha256": "9427c9c319a1154a006cd4428c965699053fc92ed7031e92f22ca24924e38f56",
+          "security": false,
+          "notes": {
+            "en": "Projects list their machines and Kafka services: which broker or controller runs on which node. The owner of an SSH connection decides if a project may use it to read a node, and can take that back. Reading the health of a node comes in a later version.",
+            "fa": "پروژه‌ها ماشین‌ها و سرویس‌های Kafka خود را نشان می‌دهند: کدام broker یا controller روی کدام نود اجرا می‌شود. مالک هر اتصال SSH تصمیم می‌گیرد پروژه بتواند با آن یک نود را بخواند یا نه، و می‌تواند اجازه را پس بگیرد. خواندن سلامت نود در نسخهٔ بعدی می‌آید.",
+            "ar": "تعرض المشاريع أجهزتها وخدمات Kafka: أي broker أو controller يعمل على أي عقدة. ويقرر مالك اتصال SSH ما إذا كان للمشروع أن يقرأ به عقدة، ويمكنه سحب الإذن. قراءة حالة العقدة تأتي في إصدار لاحق."
+          },
+          "contents": {
+            "pages": [
+              "dev-tools-api-talk",
+              "dev-tools-git",
+              "dev-tools-projects",
+              "dev-tools-rdp",
+              "dev-tools-servers",
+              "dev-tools-session-log",
+              "dev-tools-sftp",
+              "dev-tools-ssh"
+            ],
+            "tables": [
+              "devt_collections",
+              "devt_connections",
+              "devt_environments",
+              "devt_folders",
+              "devt_host_keys",
+              "devt_nodes",
+              "devt_projects",
+              "devt_requests",
+              "devt_servers",
+              "devt_service_instances",
+              "devt_services",
+              "devt_session_log",
+              "devt_shares",
+              "devt_variable_overrides",
+              "devt_variables"
+            ],
+            "apis": [
+              "DELETE /api/dev-tools/api-talk/collections/:id",
+              "DELETE /api/dev-tools/api-talk/collections/:id/shares/:userId",
+              "DELETE /api/dev-tools/api-talk/folders/:id",
+              "DELETE /api/dev-tools/api-talk/requests/:id",
+              "DELETE /api/dev-tools/environments/:id",
+              "DELETE /api/dev-tools/projects/:id",
+              "GET /api/dev-tools/api-talk/collections",
+              "GET /api/dev-tools/api-talk/collections/:id",
+              "GET /api/dev-tools/api-talk/collections/:id/shares",
+              "GET /api/dev-tools/api-talk/requests/:id",
+              "GET /api/dev-tools/environments/:id/variables",
+              "GET /api/dev-tools/git/branches",
+              "GET /api/dev-tools/git/diff",
+              "GET /api/dev-tools/git/log",
+              "GET /api/dev-tools/git/pull-request",
+              "GET /api/dev-tools/git/status",
+              "GET /api/dev-tools/projects",
+              "GET /api/dev-tools/projects/:id",
+              "GET /api/dev-tools/rdp/connections",
+              "GET /api/dev-tools/servers",
+              "GET /api/dev-tools/session-log",
+              "GET /api/dev-tools/sftp/connections",
+              "GET /api/dev-tools/sftp/connections/:id/files",
+              "GET /api/dev-tools/ssh/connections",
+              "PATCH /api/dev-tools/api-talk/collections/:id",
+              "PATCH /api/dev-tools/api-talk/folders/:id",
+              "PATCH /api/dev-tools/api-talk/requests/:id",
+              "PATCH /api/dev-tools/environments/:id",
+              "PATCH /api/dev-tools/projects/:id",
+              "POST /api/dev-tools/api-talk/collections",
+              "POST /api/dev-tools/api-talk/collections/:id/duplicate",
+              "POST /api/dev-tools/api-talk/collections/:id/folders",
+              "POST /api/dev-tools/api-talk/collections/:id/requests",
+              "POST /api/dev-tools/api-talk/folders/:id/duplicate",
+              "POST /api/dev-tools/api-talk/import/openapi",
+              "POST /api/dev-tools/api-talk/requests/:id/duplicate",
+              "POST /api/dev-tools/api-talk/requests/:id/run",
+              "POST /api/dev-tools/git/branches",
+              "POST /api/dev-tools/git/checkout",
+              "POST /api/dev-tools/git/commit",
+              "POST /api/dev-tools/git/discard",
+              "POST /api/dev-tools/git/fetch",
+              "POST /api/dev-tools/git/pull",
+              "POST /api/dev-tools/git/push",
+              "POST /api/dev-tools/git/stage",
+              "POST /api/dev-tools/git/unstage",
+              "POST /api/dev-tools/projects",
+              "POST /api/dev-tools/projects/:id/environments",
+              "POST /api/dev-tools/sftp/connections/:id/files/delete",
+              "POST /api/dev-tools/sftp/connections/:id/files/mkdir",
+              "POST /api/dev-tools/sftp/connections/:id/files/rename",
+              "PUT /api/dev-tools/api-talk/collections/:id/shares"
+            ],
+            "menus": [
+              "studio"
+            ],
+            "workflows": [],
+            "serverModules": [
+              "dev-tools"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "2.3.0",
           "releasedAt": "2026-12-24T05:20:57.860Z",
