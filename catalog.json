@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 4,
-  "publishedAt": "2026-12-24T04:31:43.645Z",
+  "sequence": 5,
+  "publishedAt": "2026-12-24T04:47:49.338Z",
   "platform": {
     "version": "0.0.51",
     "releasedAt": "2026-12-24T04:12:15.746Z",
@@ -188,6 +188,188 @@
             ],
             "apis": [],
             "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Voting",
+        "fa": "رأی‌گیری",
+        "ar": "التصويت"
+      },
+      "summary": {
+        "en": "Prepare a voting, invite people by role, let everyone vote once, and see the result.",
+        "fa": "رأی‌گیری بسازید، افراد را با نقششان دعوت کنید، هر نفر یک بار رأی بدهد و نتیجه را ببینید.",
+        "ar": "حضّر تصويتًا، وادعُ الأشخاص حسب أدوارهم، ودع كل شخص يصوّت مرة واحدة، ثم شاهد النتيجة."
+      },
+      "description": {
+        "en": "Voting is for decisions inside your organization, such as choosing a representative or a date. A manager writes the questions and options, picks the roles that may take part, and sets the end. Everyone with one of the roles is notified, votes once and gets a tracking code.\n\nThe result is counted from the stored votes each time. Managers follow the turnout and the result while people vote. Voters see the totals after the voting closes. A vote cannot be changed or deleted.\n\nBefore you start: votes are not secret. The managers of a voting see each vote with the name of the voter, and the voting page says so. Do not use it when the law or your rules require a secret ballot. It needs SQL Server. Only signed-in users can vote. Uninstalling keeps the votings and the votes.",
+        "fa": "این بسته برای تصمیم‌های داخل سازمان است، مثل انتخاب نماینده یا تعیین تاریخ. مدیر پرسش‌ها و گزینه‌ها را می‌نویسد، نقش‌هایی را که حق رأی دارند انتخاب می‌کند و زمان پایان را می‌گذارد. هر کسی که یکی از آن نقش‌ها را دارد خبر می‌گیرد، یک بار رأی می‌دهد و کد پیگیری می‌گیرد.\n\nنتیجه هر بار از روی رأی‌های ذخیره‌شده شمرده می‌شود. مدیران در طول رأی‌گیری میزان مشارکت و نتیجه را دنبال می‌کنند. رأی‌دهندگان جمع رأی‌ها را پس از پایان می‌بینند. رأی قابل تغییر یا حذف نیست.\n\nپیش از شروع: رأی‌ها مخفی نیستند. مدیران رأی‌گیری هر رأی را با نام رأی‌دهنده می‌بینند و صفحهٔ رأی هم این را می‌گوید. اگر قانون یا مقررات شما رأی مخفی لازم دارد، از این بسته استفاده نکنید. این بسته SQL Server لازم دارد. فقط کاربران واردشده می‌توانند رأی بدهند. با حذف بسته، رأی‌گیری‌ها و رأی‌ها باقی می‌مانند.",
+        "ar": "هذه الحزمة للقرارات داخل مؤسستك، مثل اختيار ممثل أو تحديد موعد. يكتب المدير الأسئلة والخيارات، ويختار الأدوار التي يحق لها المشاركة، ويحدد وقت الانتهاء. يتلقى كل من لديه أحد هذه الأدوار إشعارًا، ويصوّت مرة واحدة، ويحصل على رمز متابعة.\n\nتُحسب النتيجة من الأصوات المخزنة في كل مرة. يتابع المديرون نسبة المشاركة والنتيجة أثناء التصويت، ويرى المصوّتون المجاميع بعد إغلاق التصويت. لا يمكن تغيير الصوت أو حذفه.\n\nقبل البدء: الأصوات ليست سرية. يرى مديرو التصويت كل صوت مع اسم صاحبه، وتوضح صفحة التصويت ذلك. لا تستخدم الحزمة إذا كان القانون أو لوائحك تتطلب اقتراعًا سريًا. تحتاج الحزمة إلى SQL Server. يمكن للمستخدمين المسجلين فقط التصويت. إزالة الحزمة تُبقي التصويتات والأصوات."
+      },
+      "features": [
+        {
+          "en": "Several questions in one voting, each with one choice or more",
+          "fa": "چند پرسش در یک رأی‌گیری، هر کدام با یک یا چند انتخاب",
+          "ar": "عدة أسئلة في تصويت واحد، ولكل منها خيار واحد أو أكثر"
+        },
+        {
+          "en": "Invitation by role, and a reminder for people who have not voted",
+          "fa": "دعوت با نقش، و یادآوری برای کسانی که رأی نداده‌اند",
+          "ar": "الدعوة حسب الدور، وتذكير لمن لم يصوّتوا"
+        },
+        {
+          "en": "One vote for each person, a blank vote if they want, and a tracking code",
+          "fa": "یک رأی برای هر نفر، امکان رأی سفید، و کد پیگیری",
+          "ar": "صوت واحد لكل شخص، مع إمكان الصوت الأبيض، ورمز متابعة"
+        },
+        {
+          "en": "Closes by itself at the end, or by hand",
+          "fa": "بسته‌شدن خودکار در زمان پایان، یا به‌صورت دستی",
+          "ar": "يُغلق تلقائيًا عند الانتهاء أو يدويًا"
+        },
+        {
+          "en": "Result, turnout and the list of votes, with an Excel download",
+          "fa": "نتیجه، میزان مشارکت و فهرست رأی‌ها، با دریافت اکسل",
+          "ar": "النتيجة ونسبة المشاركة وقائمة الأصوات، مع تنزيل Excel"
+        },
+        {
+          "en": "Its own role, so a manager of votings does not need to be an administrator",
+          "fa": "نقش جداگانه، تا مدیر رأی‌گیری لازم نباشد مدیر سیستم باشد",
+          "ar": "دور خاص، فلا يلزم أن يكون مدير التصويت مديرًا للنظام"
+        },
+        {
+          "en": "The assistant can prepare votings and read results in chat",
+          "fa": "دستیار می‌تواند در چت رأی‌گیری آماده کند و نتیجه را بخواند",
+          "ar": "يمكن للمساعد تحضير التصويتات وقراءة النتائج في الدردشة"
+        }
+      ],
+      "category": "organization",
+      "publisher": {
+        "name": "AppEndO",
+        "official": true
+      },
+      "license": {
+        "name": "AppEndO License",
+        "url": "https://github.com/mirshahreza/AppEndO-Release/blob/main/LICENSE"
+      },
+      "support": {
+        "url": "https://github.com/mirshahreza/AppEndO-Packages/issues"
+      },
+      "featured": 3,
+      "id": "voting",
+      "icon": {
+        "path": "packages/voting/images/f534c3510aa5a04d.svg",
+        "sha256": "f534c3510aa5a04d89b6f032c4e570de89c0e98098ec8a80ad66ee08baaa2fb5"
+      },
+      "screenshots": [
+        {
+          "path": "packages/voting/images/cd79439b9b154f2d.png",
+          "sha256": "cd79439b9b154f2d2469430af1d579937d47bd833ff29e2c45e990195c710942",
+          "alt": {
+            "en": "The result and the turnout of a voting",
+            "fa": "نتیجه و میزان مشارکت یک رأی‌گیری",
+            "ar": "نتيجة تصويت ونسبة المشاركة فيه"
+          }
+        },
+        {
+          "path": "packages/voting/images/f59b0ebb9166ac56.png",
+          "sha256": "f59b0ebb9166ac5684783fcee8341667bea342b5f6952e5bbc29e8520ca0aabc",
+          "alt": {
+            "en": "The page where a person votes",
+            "fa": "صفحه‌ای که فرد در آن رأی می‌دهد",
+            "ar": "الصفحة التي يصوّت فيها الشخص"
+          }
+        },
+        {
+          "path": "packages/voting/images/7b3b016a24a47ea9.png",
+          "sha256": "7b3b016a24a47ea92f3b3df09f2cfbf84174c9676587225cf2a41fe652f02614",
+          "alt": {
+            "en": "Questions, options and audience of a voting",
+            "fa": "پرسش‌ها، گزینه‌ها و شرکت‌کنندگان یک رأی‌گیری",
+            "ar": "أسئلة التصويت وخياراته والمشاركون فيه"
+          }
+        },
+        {
+          "path": "packages/voting/images/dcce9097e83766c5.png",
+          "sha256": "dcce9097e83766c52f3a43e71146290a3be41cf35db1f71075cacf59d2f6381c",
+          "alt": {
+            "en": "The list of votings in Persian",
+            "fa": "فهرست رأی‌گیری‌ها به فارسی",
+            "ar": "قائمة التصويتات بالفارسية"
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "0.1.1",
+          "releasedAt": "2026-12-24T04:47:49.338Z",
+          "requiredAppVersion": ">=0.0.35 <0.1.0",
+          "dependencies": [],
+          "file": "packages/voting/0.1.1/voting-0.1.1.zip",
+          "sizeBytes": 72310,
+          "sha256": "6aa8fe001c55f1ddb89597316259ab0e03fd6997d460a18c81afe332fa0d0496",
+          "security": false,
+          "notes": {
+            "en": "First public version. The voting page now says that votes are not secret.",
+            "fa": "اولین نسخهٔ عمومی. صفحهٔ رأی حالا می‌گوید که رأی‌ها مخفی نیستند.",
+            "ar": "أول إصدار عام. توضح صفحة التصويت الآن أن الأصوات ليست سرية."
+          },
+          "contents": {
+            "pages": [
+              "voting-editor",
+              "voting-my-votings",
+              "voting-results",
+              "voting-vote",
+              "voting-votings"
+            ],
+            "tables": [
+              "vote_audiences",
+              "vote_ballot_choices",
+              "vote_ballots",
+              "vote_options",
+              "vote_questions",
+              "vote_votings"
+            ],
+            "apis": [
+              "DELETE /api/voting/options/:id",
+              "DELETE /api/voting/questions/:id",
+              "DELETE /api/voting/votings/:id",
+              "GET /api/voting/audience-roles",
+              "GET /api/voting/my/votings",
+              "GET /api/voting/my/votings/:id",
+              "GET /api/voting/votings",
+              "GET /api/voting/votings/:id",
+              "GET /api/voting/votings/:id/ballots",
+              "GET /api/voting/votings/:id/results",
+              "PATCH /api/voting/options/:id",
+              "PATCH /api/voting/questions/:id",
+              "PATCH /api/voting/votings/:id",
+              "POST /api/voting/my/votings/:id/ballot",
+              "POST /api/voting/questions/:id/options",
+              "POST /api/voting/votings",
+              "POST /api/voting/votings/:id/archive",
+              "POST /api/voting/votings/:id/close",
+              "POST /api/voting/votings/:id/open",
+              "POST /api/voting/votings/:id/questions",
+              "POST /api/voting/votings/:id/remind",
+              "PUT /api/voting/questions/:id/options/order",
+              "PUT /api/voting/votings/:id/audience",
+              "PUT /api/voting/votings/:id/questions/order"
+            ],
+            "menus": [
+              "voting"
+            ],
             "workflows": [],
             "serverModules": [
               "main"
