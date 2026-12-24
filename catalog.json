@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 5,
-  "publishedAt": "2026-12-24T04:47:49.338Z",
+  "sequence": 6,
+  "publishedAt": "2026-12-24T05:20:57.860Z",
   "platform": {
     "version": "0.0.51",
     "releasedAt": "2026-12-24T04:12:15.746Z",
@@ -191,6 +191,230 @@
             "workflows": [],
             "serverModules": [
               "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Dev Tools",
+        "fa": "ابزارهای توسعه",
+        "ar": "أدوات التطوير"
+      },
+      "summary": {
+        "en": "Server files, SSH terminals, remote desktops, API requests and Git, inside Studio.",
+        "fa": "فایل‌های سرور، ترمینال SSH، ریموت دسکتاپ، درخواست API و گیت، داخل استودیو.",
+        "ar": "ملفات الخوادم وطرفيات SSH وأسطح المكتب البعيدة وطلبات API وGit داخل الاستوديو."
+      },
+      "description": {
+        "en": "Dev Tools adds five tools to the Studio menu: SFTP and FTP files, an SSH terminal, remote desktop (RDP), API Talk for HTTP requests, and Git for the folder the app runs in. Each tool has its own page and its own role, so you decide who gets which one.\n\nA project keeps the servers and API collections of one system together, by environment. Production has a red mark and asks before files are deleted or data is changed.\n\nConnections and request collections belong to the person who made them. The owner can share one with a colleague to use or to edit. Passwords and keys are stored encrypted and are never sent to the page.\n\nBefore you start: it needs SQL Server. Remote desktop also needs the free gateway Apache Guacamole guacd next to the app. The first time you open an SSH or SFTP connection, you confirm the identity key of the server; if the key changes later, the connection is refused until its owner confirms the new one. Plain FTP is not encrypted. API Talk calls private and local addresses only when the server administrator has allowed them. Uninstalling keeps the connections and collections.",
+        "fa": "این بسته پنج ابزار به منوی استودیو اضافه می‌کند: فایل‌های SFTP و FTP، ترمینال SSH، ریموت دسکتاپ (RDP)، گفتگوی API برای درخواست‌های HTTP، و گیت برای پوشه‌ای که برنامه در آن اجرا می‌شود. هر ابزار صفحه و نقش خودش را دارد و شما تعیین می‌کنید چه کسی به کدام دسترسی داشته باشد.\n\nهر پروژه سرورها و مجموعه‌های API یک سامانه را به تفکیک محیط کنار هم نگه می‌دارد. محیط عملیاتی نشان قرمز دارد و پیش از حذف فایل یا تغییر داده تأیید می‌خواهد.\n\nاتصال‌ها و مجموعه‌های درخواست مال سازندهٔ آن‌هاست. مالک می‌تواند هر کدام را برای استفاده یا ویرایش با همکارش به اشتراک بگذارد. رمزها و کلیدها رمزنگاری‌شده ذخیره می‌شوند و هیچ‌وقت به صفحه فرستاده نمی‌شوند.\n\nپیش از شروع: این بسته SQL Server لازم دارد. ریموت دسکتاپ به درگاه رایگان Apache Guacamole guacd در کنار برنامه هم نیاز دارد. بار اولی که یک اتصال SSH یا SFTP را باز می‌کنید، کلید شناسایی سرور را تأیید می‌کنید؛ اگر کلید بعداً عوض شود، اتصال تا تأیید دوبارهٔ مالک رد می‌شود. FTP ساده رمزنگاری ندارد. گفتگوی API نشانی‌های خصوصی و محلی را فقط وقتی صدا می‌زند که مدیر سرور آن‌ها را مجاز کرده باشد. با حذف بسته، اتصال‌ها و مجموعه‌ها باقی می‌مانند.",
+        "ar": "تضيف هذه الحزمة خمس أدوات إلى قائمة الاستوديو: ملفات SFTP وFTP، وطرفية SSH، وسطح المكتب البعيد (RDP)، ومحادثة API لطلبات HTTP، وGit للمجلد الذي يعمل فيه التطبيق. لكل أداة صفحتها ودورها، فتقرر أنت من يصل إلى أي منها.\n\nيجمع كل مشروع خوادم النظام ومجموعات API حسب البيئة. وتظهر على بيئة الإنتاج علامة حمراء ويُطلب التأكيد قبل حذف الملفات أو تغيير البيانات.\n\nالاتصالات ومجموعات الطلبات ملك لمن أنشأها، ويمكن للمالك مشاركتها مع زميل للاستخدام أو التحرير. تُخزَّن كلمات المرور والمفاتيح مشفّرة ولا تُرسل إلى الصفحة أبدًا.\n\nقبل البدء: تحتاج الحزمة إلى SQL Server. ويحتاج سطح المكتب البعيد أيضًا إلى البوابة المجانية Apache Guacamole guacd بجانب التطبيق. عند فتح اتصال SSH أو SFTP لأول مرة تؤكد مفتاح هوية الخادم؛ وإذا تغيّر المفتاح لاحقًا يُرفض الاتصال حتى يؤكد مالكه المفتاح الجديد. أما FTP العادي فغير مشفّر. لا تستدعي محادثة API العناوين الخاصة أو المحلية إلا إذا سمح بها مسؤول الخادم. إزالة الحزمة تُبقي الاتصالات والمجموعات."
+      },
+      "features": [
+        {
+          "en": "Browse, upload, download, rename and delete files over SFTP, FTP or FTPS",
+          "fa": "دیدن، بارگذاری، دریافت، تغییر نام و حذف فایل با SFTP، FTP یا FTPS",
+          "ar": "تصفح الملفات ورفعها وتنزيلها وإعادة تسميتها وحذفها عبر SFTP أو FTP أو FTPS"
+        },
+        {
+          "en": "An SSH terminal in the browser, with password or key sign-in",
+          "fa": "ترمینال SSH در مرورگر، با ورود با رمز یا کلید",
+          "ar": "طرفية SSH في المتصفح مع الدخول بكلمة مرور أو مفتاح"
+        },
+        {
+          "en": "Windows desktops in the browser over RDP",
+          "fa": "دسکتاپ ویندوز در مرورگر با RDP",
+          "ar": "أسطح مكتب Windows في المتصفح عبر RDP"
+        },
+        {
+          "en": "HTTP requests in collections, with checks on the answer and import from OpenAPI, Postman and cURL",
+          "fa": "درخواست‌های HTTP در مجموعه‌ها، با بررسی پاسخ و ورود از OpenAPI، Postman و cURL",
+          "ar": "طلبات HTTP في مجموعات مع فحص الرد والاستيراد من OpenAPI وPostman وcURL"
+        },
+        {
+          "en": "See, commit, pull and push the changes of the app folder with Git; push is never forced",
+          "fa": "دیدن، کامیت، دریافت و ارسال تغییرات پوشهٔ برنامه با گیت؛ ارسال هیچ‌وقت اجباری نیست",
+          "ar": "عرض تغييرات مجلد التطبيق وتثبيتها وسحبها ودفعها عبر Git؛ الدفع لا يكون قسريًا أبدًا"
+        },
+        {
+          "en": "A separate role for each tool, and sharing of each connection or collection",
+          "fa": "نقش جدا برای هر ابزار، و اشتراک‌گذاری هر اتصال یا مجموعه",
+          "ar": "دور منفصل لكل أداة، ومشاركة كل اتصال أو مجموعة"
+        },
+        {
+          "en": "A log of who was connected to which server, when and why it ended; never what was done there",
+          "fa": "گزارش اینکه چه کسی، کی به کدام سرور وصل بود و چرا تمام شد؛ بدون ثبت کارهای انجام‌شده",
+          "ar": "سجل بمن اتصل بأي خادم ومتى ولماذا انتهت الجلسة، دون تسجيل ما جرى فيها"
+        },
+        {
+          "en": "The assistant can work with files, saved requests and Git in chat",
+          "fa": "دستیار می‌تواند در چت با فایل‌ها، درخواست‌های ذخیره‌شده و گیت کار کند",
+          "ar": "يمكن للمساعد العمل مع الملفات والطلبات المحفوظة وGit في الدردشة"
+        }
+      ],
+      "category": "developer",
+      "publisher": {
+        "name": "AppEndO",
+        "official": true
+      },
+      "license": {
+        "name": "AppEndO License",
+        "url": "https://github.com/mirshahreza/AppEndO-Release/blob/main/LICENSE"
+      },
+      "support": {
+        "url": "https://github.com/mirshahreza/AppEndO-Packages/issues"
+      },
+      "featured": 2,
+      "id": "dev-tools",
+      "icon": {
+        "path": "packages/dev-tools/images/5672ced9ee8535c2.svg",
+        "sha256": "5672ced9ee8535c2142d7774369b80f7ae16ab4689eefcd380813cf0f2d203ff"
+      },
+      "screenshots": [
+        {
+          "path": "packages/dev-tools/images/1dc911b21efd2382.png",
+          "sha256": "1dc911b21efd238289a440322ab6463bec453bc85f9f1a8877a2aeae4421d17d",
+          "alt": {
+            "en": "Files of a server over SFTP",
+            "fa": "فایل‌های یک سرور با SFTP",
+            "ar": "ملفات خادم عبر SFTP"
+          }
+        },
+        {
+          "path": "packages/dev-tools/images/eb8c8b0a9cfaab75.png",
+          "sha256": "eb8c8b0a9cfaab750365194154847d31756b8716bc62bf372e6352d502a9e07f",
+          "alt": {
+            "en": "An SSH terminal and the list of connections",
+            "fa": "ترمینال SSH و فهرست اتصال‌ها",
+            "ar": "طرفية SSH وقائمة الاتصالات"
+          }
+        },
+        {
+          "path": "packages/dev-tools/images/650858a466e7639e.png",
+          "sha256": "650858a466e7639e839d1d8f68d13c862c7ba6073037ef12bcf044f2f14178e5",
+          "alt": {
+            "en": "A saved API request, its answer and its checks",
+            "fa": "یک درخواست API ذخیره‌شده با پاسخ و بررسی‌های آن",
+            "ar": "طلب API محفوظ مع الرد وفحوصاته"
+          }
+        },
+        {
+          "path": "packages/dev-tools/images/f3e4560937e39b73.png",
+          "sha256": "f3e4560937e39b73d8fb3d60858f5d47a0a3e6ec63d908e19de7ace4e0529db6",
+          "alt": {
+            "en": "Changed files and what changed in one of them",
+            "fa": "فایل‌های تغییرکرده و تغییرات یکی از آن‌ها",
+            "ar": "الملفات المتغيرة وما تغيّر في أحدها"
+          }
+        }
+      ],
+      "versions": [
+        {
+          "version": "2.3.0",
+          "releasedAt": "2026-12-24T05:20:57.860Z",
+          "requiredAppVersion": ">=0.0.51 <0.1.0",
+          "dependencies": [],
+          "file": "packages/dev-tools/2.3.0/dev-tools-2.3.0.zip",
+          "sizeBytes": 496705,
+          "sha256": "5860383865acd47aa50961b8c7f0c27679fb0944c4a5c0b509d8e4d5cb6f8b35",
+          "security": false,
+          "notes": {
+            "en": "First public version. Projects keep the servers and API collections of a system together, by environment. Production has a red mark and asks before files are deleted or data is changed. Variables let one API request run in every environment.",
+            "fa": "اولین نسخهٔ عمومی. پروژه‌ها سرورها و مجموعه‌های API یک سامانه را به تفکیک محیط کنار هم نگه می‌دارند. محیط عملیاتی نشان قرمز دارد و پیش از حذف فایل یا تغییر داده تأیید می‌خواهد. با متغیرها یک درخواست API در همهٔ محیط‌ها اجرا می‌شود.",
+            "ar": "أول إصدار عام. تجمع المشاريع خوادم النظام ومجموعات API حسب البيئة. وتظهر على بيئة الإنتاج علامة حمراء ويُطلب التأكيد قبل حذف الملفات أو تغيير البيانات. وبالمتغيرات يعمل طلب API واحد في كل البيئات."
+          },
+          "contents": {
+            "pages": [
+              "dev-tools-api-talk",
+              "dev-tools-git",
+              "dev-tools-projects",
+              "dev-tools-rdp",
+              "dev-tools-servers",
+              "dev-tools-session-log",
+              "dev-tools-sftp",
+              "dev-tools-ssh"
+            ],
+            "tables": [
+              "devt_collections",
+              "devt_connections",
+              "devt_environments",
+              "devt_folders",
+              "devt_host_keys",
+              "devt_projects",
+              "devt_requests",
+              "devt_servers",
+              "devt_session_log",
+              "devt_shares",
+              "devt_variable_overrides",
+              "devt_variables"
+            ],
+            "apis": [
+              "DELETE /api/dev-tools/api-talk/collections/:id",
+              "DELETE /api/dev-tools/api-talk/collections/:id/shares/:userId",
+              "DELETE /api/dev-tools/api-talk/folders/:id",
+              "DELETE /api/dev-tools/api-talk/requests/:id",
+              "DELETE /api/dev-tools/environments/:id",
+              "DELETE /api/dev-tools/projects/:id",
+              "GET /api/dev-tools/api-talk/collections",
+              "GET /api/dev-tools/api-talk/collections/:id",
+              "GET /api/dev-tools/api-talk/collections/:id/shares",
+              "GET /api/dev-tools/api-talk/requests/:id",
+              "GET /api/dev-tools/environments/:id/variables",
+              "GET /api/dev-tools/git/branches",
+              "GET /api/dev-tools/git/diff",
+              "GET /api/dev-tools/git/log",
+              "GET /api/dev-tools/git/pull-request",
+              "GET /api/dev-tools/git/status",
+              "GET /api/dev-tools/projects",
+              "GET /api/dev-tools/projects/:id",
+              "GET /api/dev-tools/rdp/connections",
+              "GET /api/dev-tools/servers",
+              "GET /api/dev-tools/session-log",
+              "GET /api/dev-tools/sftp/connections",
+              "GET /api/dev-tools/sftp/connections/:id/files",
+              "GET /api/dev-tools/ssh/connections",
+              "PATCH /api/dev-tools/api-talk/collections/:id",
+              "PATCH /api/dev-tools/api-talk/folders/:id",
+              "PATCH /api/dev-tools/api-talk/requests/:id",
+              "PATCH /api/dev-tools/environments/:id",
+              "PATCH /api/dev-tools/projects/:id",
+              "POST /api/dev-tools/api-talk/collections",
+              "POST /api/dev-tools/api-talk/collections/:id/duplicate",
+              "POST /api/dev-tools/api-talk/collections/:id/folders",
+              "POST /api/dev-tools/api-talk/collections/:id/requests",
+              "POST /api/dev-tools/api-talk/folders/:id/duplicate",
+              "POST /api/dev-tools/api-talk/import/openapi",
+              "POST /api/dev-tools/api-talk/requests/:id/duplicate",
+              "POST /api/dev-tools/api-talk/requests/:id/run",
+              "POST /api/dev-tools/git/branches",
+              "POST /api/dev-tools/git/checkout",
+              "POST /api/dev-tools/git/commit",
+              "POST /api/dev-tools/git/discard",
+              "POST /api/dev-tools/git/fetch",
+              "POST /api/dev-tools/git/pull",
+              "POST /api/dev-tools/git/push",
+              "POST /api/dev-tools/git/stage",
+              "POST /api/dev-tools/git/unstage",
+              "POST /api/dev-tools/projects",
+              "POST /api/dev-tools/projects/:id/environments",
+              "POST /api/dev-tools/sftp/connections/:id/files/delete",
+              "POST /api/dev-tools/sftp/connections/:id/files/mkdir",
+              "POST /api/dev-tools/sftp/connections/:id/files/rename",
+              "PUT /api/dev-tools/api-talk/collections/:id/shares"
+            ],
+            "menus": [
+              "studio"
+            ],
+            "workflows": [],
+            "serverModules": [
+              "dev-tools"
             ],
             "languages": [
               "ar",
