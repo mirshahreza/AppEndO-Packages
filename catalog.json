@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 29,
-  "publishedAt": "2026-12-30T05:23:20.162Z",
+  "sequence": 30,
+  "publishedAt": "2026-12-30T05:30:03.107Z",
   "platform": {
     "version": "0.0.68",
     "releasedAt": "2026-12-30T05:23:20.162Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.6.2",
+          "releasedAt": "2026-12-30T05:30:03.107Z",
+          "requiredAppVersion": ">=0.0.68 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.6.2/cms-1.6.2.zip",
+          "sizeBytes": 59736,
+          "sha256": "0baa3a96778665fcb691e18bd2900ba7e9048d3018e82c2cde15b38de6702c90",
+          "security": false,
+          "notes": {
+            "en": "Needs platform 0.0.68 or newer. The tag list has pages and a sort control like the content list, and both lists remember your sort. Empty lists say more clearly why nothing is shown, and a page without access says so. When Save is off, the button says why.",
+            "fa": "به پلتفرم 0.0.68 یا جدیدتر نیاز دارد. فهرست برچسب‌ها هم مثل فهرست محتوا صفحه‌بندی و مرتب‌سازی دارد و هر دو فهرست ترتیب انتخابی شما را به یاد می‌سپارند. فهرست خالی روشن‌تر می‌گوید چرا چیزی نیست و صفحه‌ای که به آن دسترسی ندارید همین را می‌گوید. وقتی «ذخیره» غیرفعال است، دکمه دلیلش را می‌گوید.",
+            "ar": "تحتاج إلى المنصة 0.0.68 أو أحدث. أصبحت لقائمة الوسوم صفحات وترتيب مثل قائمة المحتوى، وتتذكر القائمتان ترتيبك. توضح القوائم الفارغة سبب عدم ظهور شيء، وتخبرك الصفحة إن لم يكن لديك وصول. وعندما يكون «حفظ» معطلًا يذكر الزر السبب."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.6.1",
           "releasedAt": "2026-12-30T05:20:40.089Z",
