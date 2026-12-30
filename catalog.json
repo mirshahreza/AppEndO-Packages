@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 30,
-  "publishedAt": "2026-12-30T05:30:03.107Z",
+  "sequence": 31,
+  "publishedAt": "2026-12-30T05:30:46.349Z",
   "platform": {
     "version": "0.0.68",
     "releasedAt": "2026-12-30T05:23:20.162Z",
@@ -1048,6 +1048,76 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.1.3",
+          "releasedAt": "2026-12-30T05:30:46.349Z",
+          "requiredAppVersion": ">=0.0.67 <0.1.0",
+          "dependencies": [],
+          "file": "packages/voting/0.1.3/voting-0.1.3.zip",
+          "sizeBytes": 73044,
+          "sha256": "394854dc01a802c7a2d070911559f4656764952e716accd00a424f05c8d60155",
+          "security": false,
+          "notes": {
+            "en": "Built on platform 0.0.68; the pages keep working with the new moods and glass of Appearance. Coming back from a voting shows the same search, filter and page. An empty or failed list has a button for the next step, and an unavailable action says why. The number of selections accepts Persian and Arabic digits. Notification by email and use through the live assistant have not been tried out.",
+            "fa": "روی پلتفرم 0.0.68 ساخته شده و صفحه‌ها با حال‌وهواها و حالت شیشه‌ای تازهٔ «ظاهر» سازگارند. پس از برگشت از یک رأی‌گیری، همان جستجو، فیلتر و صفحه دیده می‌شود. فهرست خالی یا ناموفق دکمهٔ قدم بعدی دارد و کار غیرفعال دلیلش را می‌گوید. تعداد انتخاب، رقم فارسی و عربی را هم می‌پذیرد. اعلان ایمیلی و کار با دستیار زنده آزمایش نشده‌اند.",
+            "ar": "مبني على المنصة 0.0.68، وتتوافق الصفحات مع أنماط المظهر الجديدة والوضع الزجاجي. عند العودة من تصويت يظهر البحث نفسه وعامل التصفية والصفحة نفسها. للقائمة الفارغة أو التي تعذّر تحميلها زر للخطوة التالية، والإجراء غير المتاح يوضح السبب. يقبل عدد الاختيارات الأرقام الفارسية والعربية. لم يُجرَّب الإشعار بالبريد الإلكتروني ولا الاستخدام عبر المساعد المباشر."
+          },
+          "contents": {
+            "pages": [
+              "voting-editor",
+              "voting-my-votings",
+              "voting-results",
+              "voting-vote",
+              "voting-votings"
+            ],
+            "tables": [
+              "vote_audiences",
+              "vote_ballot_choices",
+              "vote_ballots",
+              "vote_options",
+              "vote_questions",
+              "vote_votings"
+            ],
+            "apis": [
+              "DELETE /api/voting/options/:id",
+              "DELETE /api/voting/questions/:id",
+              "DELETE /api/voting/votings/:id",
+              "GET /api/voting/audience-roles",
+              "GET /api/voting/my/votings",
+              "GET /api/voting/my/votings/:id",
+              "GET /api/voting/votings",
+              "GET /api/voting/votings/:id",
+              "GET /api/voting/votings/:id/ballots",
+              "GET /api/voting/votings/:id/results",
+              "PATCH /api/voting/options/:id",
+              "PATCH /api/voting/questions/:id",
+              "PATCH /api/voting/votings/:id",
+              "POST /api/voting/my/votings/:id/ballot",
+              "POST /api/voting/questions/:id/options",
+              "POST /api/voting/votings",
+              "POST /api/voting/votings/:id/archive",
+              "POST /api/voting/votings/:id/close",
+              "POST /api/voting/votings/:id/open",
+              "POST /api/voting/votings/:id/questions",
+              "POST /api/voting/votings/:id/remind",
+              "PUT /api/voting/questions/:id/options/order",
+              "PUT /api/voting/votings/:id/audience",
+              "PUT /api/voting/votings/:id/questions/order"
+            ],
+            "menus": [
+              "voting"
+            ],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "0.1.2",
           "releasedAt": "2026-12-30T04:15:30.130Z",
