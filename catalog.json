@@ -1,12 +1,12 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 31,
-  "publishedAt": "2026-12-30T05:30:46.349Z",
+  "sequence": 32,
+  "publishedAt": "2026-12-30T06:26:47.288Z",
   "platform": {
-    "version": "0.0.68",
-    "releasedAt": "2026-12-30T05:23:20.162Z",
-    "url": "https://github.com/mirshahreza/AppEndO-Release/releases/tag/v0.0.68",
+    "version": "0.0.69",
+    "releasedAt": "2026-12-30T06:26:47.288Z",
+    "url": "https://github.com/mirshahreza/AppEndO-Release/releases/tag/v0.0.69",
     "security": false
   },
   "packages": [
