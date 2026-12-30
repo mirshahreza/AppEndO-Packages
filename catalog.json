@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 32,
-  "publishedAt": "2026-12-30T06:26:47.288Z",
+  "sequence": 33,
+  "publishedAt": "2026-12-30T07:02:49.037Z",
   "platform": {
     "version": "0.0.69",
     "releasedAt": "2026-12-30T06:26:47.288Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.6.3",
+          "releasedAt": "2026-12-30T07:02:49.037Z",
+          "requiredAppVersion": ">=0.0.69 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.6.3/cms-1.6.3.zip",
+          "sizeBytes": 59736,
+          "sha256": "5c579bead29a08767c43f1bb5337046b6f11cadbc40d3cd13b36aa0eb57b5efa",
+          "security": false,
+          "notes": {
+            "en": "Needs platform 0.0.69 or newer. Built on the newest platform; the pages work as before.",
+            "fa": "به پلتفرم 0.0.69 یا جدیدتر نیاز دارد. روی جدیدترین پلتفرم ساخته شده و صفحه‌ها مثل قبل کار می‌کنند.",
+            "ar": "تحتاج إلى المنصة 0.0.69 أو أحدث. بُنيت على أحدث منصة، وتعمل الصفحات كما كانت."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.6.2",
           "releasedAt": "2026-12-30T05:30:03.107Z",
