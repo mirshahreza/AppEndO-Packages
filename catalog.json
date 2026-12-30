@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 36,
-  "publishedAt": "2026-12-30T09:24:20.382Z",
+  "sequence": 37,
+  "publishedAt": "2026-12-30T09:31:21.999Z",
   "platform": {
     "version": "0.0.71",
     "releasedAt": "2026-12-30T09:19:58.633Z",
@@ -1132,6 +1132,76 @@
         }
       ],
       "versions": [
+        {
+          "version": "0.1.7",
+          "releasedAt": "2026-12-30T09:31:21.999Z",
+          "requiredAppVersion": ">=0.0.67 <0.1.0",
+          "dependencies": [],
+          "file": "packages/voting/0.1.7/voting-0.1.7.zip",
+          "sizeBytes": 77413,
+          "sha256": "e7b983b52291db745cc84e708d235e52abdd3c21f207cf6eea1adb6645a3f130",
+          "security": false,
+          "notes": {
+            "en": "Every page was compared with the interface rules of platform 0.0.71. A voting can now be opened from its card on a phone and with the keyboard: lists have buttons to vote, edit and see the result. Lists can be sorted, show 50 or 100 rows, and remember filters and order. A disabled Save button says why, a long list of roles can be searched, and the votes of a voting have a wider table. Notification by email and use through the live assistant have not been tried out.",
+            "fa": "همهٔ صفحه‌ها با قاعده‌های رابط پلتفرم 0.0.71 مقایسه شد. حالا رأی‌گیری از روی کارتش در گوشی و با صفحه‌کلید هم باز می‌شود: فهرست‌ها دکمهٔ رأی دادن، ویرایش و دیدن نتیجه دارند. فهرست‌ها مرتب می‌شوند، ۵۰ یا ۱۰۰ ردیف نشان می‌دهند و فیلتر و ترتیب را به یاد می‌سپارند. دکمهٔ ذخیرهٔ غیرفعال دلیلش را می‌گوید، فهرست بلند نقش‌ها جستجو دارد و جدول رأی‌ها پهن‌تر شده است. اعلان ایمیلی و کار با دستیار زنده آزمایش نشده‌اند.",
+            "ar": "قورنت كل الصفحات بقواعد الواجهة في المنصة 0.0.71. يمكن الآن فتح التصويت من بطاقته على الهاتف وبلوحة المفاتيح: في القوائم أزرار للتصويت والتعديل وعرض النتيجة. يمكن ترتيب القوائم وعرض 50 أو 100 صف، وهي تتذكر المرشحات والترتيب. زر الحفظ المعطّل يوضح السبب، ويمكن البحث في قائمة الأدوار الطويلة، وجدول الأصوات أصبح أعرض. لم يُجرَّب الإشعار بالبريد الإلكتروني ولا الاستخدام عبر المساعد المباشر."
+          },
+          "contents": {
+            "pages": [
+              "voting-editor",
+              "voting-my-votings",
+              "voting-results",
+              "voting-vote",
+              "voting-votings"
+            ],
+            "tables": [
+              "vote_audiences",
+              "vote_ballot_choices",
+              "vote_ballots",
+              "vote_options",
+              "vote_questions",
+              "vote_votings"
+            ],
+            "apis": [
+              "DELETE /api/voting/options/:id",
+              "DELETE /api/voting/questions/:id",
+              "DELETE /api/voting/votings/:id",
+              "GET /api/voting/audience-roles",
+              "GET /api/voting/my/votings",
+              "GET /api/voting/my/votings/:id",
+              "GET /api/voting/votings",
+              "GET /api/voting/votings/:id",
+              "GET /api/voting/votings/:id/ballots",
+              "GET /api/voting/votings/:id/results",
+              "PATCH /api/voting/options/:id",
+              "PATCH /api/voting/questions/:id",
+              "PATCH /api/voting/votings/:id",
+              "POST /api/voting/my/votings/:id/ballot",
+              "POST /api/voting/questions/:id/options",
+              "POST /api/voting/votings",
+              "POST /api/voting/votings/:id/archive",
+              "POST /api/voting/votings/:id/close",
+              "POST /api/voting/votings/:id/open",
+              "POST /api/voting/votings/:id/questions",
+              "POST /api/voting/votings/:id/remind",
+              "PUT /api/voting/questions/:id/options/order",
+              "PUT /api/voting/votings/:id/audience",
+              "PUT /api/voting/votings/:id/questions/order"
+            ],
+            "menus": [
+              "voting"
+            ],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "0.1.3",
           "releasedAt": "2026-12-30T05:30:46.349Z",
