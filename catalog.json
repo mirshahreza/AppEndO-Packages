@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 35,
-  "publishedAt": "2026-12-30T09:19:58.633Z",
+  "sequence": 36,
+  "publishedAt": "2026-12-30T09:24:20.382Z",
   "platform": {
     "version": "0.0.71",
     "releasedAt": "2026-12-30T09:19:58.633Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.6.5",
+          "releasedAt": "2026-12-30T09:24:20.382Z",
+          "requiredAppVersion": ">=0.0.71 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.6.5/cms-1.6.5.zip",
+          "sizeBytes": 59736,
+          "sha256": "d62bbb2f573f66ed4c63bf290d8bc233c45761f836963a034e4dc182ad15775d",
+          "security": false,
+          "notes": {
+            "en": "Needs platform 0.0.71 or newer. Built on the newest platform: the hints of buttons and long titles have its new look, and the pages work as before.",
+            "fa": "به پلتفرم 0.0.71 یا جدیدتر نیاز دارد. روی جدیدترین پلتفرم ساخته شده است: راهنمای دکمه‌ها و عنوان‌های بلند ظاهر تازهٔ آن را دارند و صفحه‌ها مثل قبل کار می‌کنند.",
+            "ar": "تحتاج إلى المنصة 0.0.71 أو أحدث. بُنيت على أحدث منصة: تظهر تلميحات الأزرار والعناوين الطويلة بشكلها الجديد، وتعمل الصفحات كما كانت."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.6.3",
           "releasedAt": "2026-12-30T07:02:49.037Z",
