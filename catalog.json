@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 27,
-  "publishedAt": "2026-12-30T04:15:30.130Z",
+  "sequence": 28,
+  "publishedAt": "2026-12-30T05:20:40.089Z",
   "platform": {
     "version": "0.0.67",
     "releasedAt": "2026-12-30T03:59:44.824Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.6.1",
+          "releasedAt": "2026-12-30T05:20:40.089Z",
+          "requiredAppVersion": ">=0.0.67 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.6.1/cms-1.6.1.zip",
+          "sizeBytes": 57941,
+          "sha256": "34d6f9c729d82d120993fcaea1508c0663de9763601bf01e83bcd219c7d25866",
+          "security": false,
+          "notes": {
+            "en": "Needs platform 0.0.67 or newer. The question before leaving with unsaved text now comes from the platform and also covers the browser's Forward and the tag window. The image upload box says what it is for and gives the size limit.",
+            "fa": "به پلتفرم 0.0.67 یا جدیدتر نیاز دارد. پرسش قبل از خروج با متن ذخیره‌نشده حالا از خود پلتفرم می‌آید و دکمهٔ جلو در مرورگر و پنجرهٔ برچسب را هم پوشش می‌دهد. کادر بارگذاری تصویر کاربردش و سقف حجم را می‌گوید.",
+            "ar": "تحتاج إلى المنصة 0.0.67 أو أحدث. السؤال قبل المغادرة مع نص غير محفوظ يأتي الآن من المنصة ويشمل أيضًا زر التقدم في المتصفح ونافذة الوسم. ويوضح مربع رفع الصورة الغرض منه وحد الحجم."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.6.0",
           "releasedAt": "2026-12-30T03:00:10.258Z",
