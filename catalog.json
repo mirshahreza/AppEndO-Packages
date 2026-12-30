@@ -1,8 +1,8 @@
 {
   "schema": "appendo-package-catalog",
   "schemaVersion": "1.0.0",
-  "sequence": 24,
-  "publishedAt": "2026-12-29T19:56:28.030Z",
+  "sequence": 25,
+  "publishedAt": "2026-12-30T03:00:10.258Z",
   "platform": {
     "version": "0.0.66",
     "releasedAt": "2026-12-29T19:56:28.030Z",
@@ -120,6 +120,48 @@
         }
       ],
       "versions": [
+        {
+          "version": "1.6.0",
+          "releasedAt": "2026-12-30T03:00:10.258Z",
+          "requiredAppVersion": ">=0.0.66 <0.1.0",
+          "dependencies": [],
+          "file": "packages/cms/1.6.0/cms-1.6.0.zip",
+          "sizeBytes": 59368,
+          "sha256": "b1f85fc93b1ab2fa2e282c7dc5b066bb868b7b92b1da840c910d1cefbfa99862",
+          "security": false,
+          "notes": {
+            "en": "Needs platform 0.0.66 or newer. Unsaved text is no longer lost: every way out of the editor asks first, and you can type on while saving. An address or tag name that is already taken is shown at its field. Coming back to the list keeps your page and sort. Deleting a tag says how many contents have it.",
+            "fa": "به پلتفرم 0.0.66 یا جدیدتر نیاز دارد. متن ذخیره‌نشده دیگر از دست نمی‌رود: هر راه خروج از ویرایشگر اول می‌پرسد و هنگام ذخیره می‌توانید به نوشتن ادامه دهید. نشانی یا نام برچسب تکراری کنار همان فیلد نشان داده می‌شود. با برگشت به فهرست، صفحه و ترتیب شما می‌ماند. هنگام حذف برچسب، تعداد محتواهای دارای آن گفته می‌شود.",
+            "ar": "تحتاج إلى المنصة 0.0.66 أو أحدث. لا يضيع النص غير المحفوظ بعد الآن: كل خروج من المحرر يسأل أولًا، ويمكنك متابعة الكتابة أثناء الحفظ. يظهر العنوان أو اسم الوسم المكرر عند حقله. عند العودة إلى القائمة تبقى صفحتك وترتيبك. وعند حذف وسم يُذكر عدد المحتويات التي تستخدمه."
+          },
+          "contents": {
+            "pages": [
+              "cms-content-editor",
+              "cms-content-new",
+              "cms-contents-list",
+              "cms-tags"
+            ],
+            "tables": [
+              "cms_content_assets",
+              "cms_content_relations",
+              "cms_content_revisions",
+              "cms_content_tags",
+              "cms_contents",
+              "cms_settings"
+            ],
+            "apis": [],
+            "menus": [],
+            "workflows": [],
+            "serverModules": [
+              "main"
+            ],
+            "languages": [
+              "ar",
+              "en",
+              "fa"
+            ]
+          }
+        },
         {
           "version": "1.5.1",
           "releasedAt": "2026-12-24T04:31:43.645Z",
